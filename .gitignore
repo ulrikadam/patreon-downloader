@@ -1,0 +1,12 @@
+# Binaire compile (publie dans les Releases, pas dans le code)
+*.exe
+build/
+dist/
+*.spec
+__pycache__/
+
+# Ne jamais publier de cookies ou de session
+cookies*.txt
+*.cookies
+.patreon_downloader/
+.patreon_downloader.json
